@@ -1,8 +1,8 @@
 {
-  "versionCode": 19,
-  "versionName": "1.18",
-  "notes": "",
-  "fichier": "SvMaper-1.18.apk",
-  "taille": 473024,
-  "sha256": "f8837bb6e40f837eab2da6d0abf6501b7c2082d6b8bf2d5618d6818f0695aab2"
+  "versionCode": 20,
+  "versionName": "1.19",
+  "notes": "• correction de bug",
+  "fichier": "SvMaper-1.19.apk",
+  "taille": 473089,
+  "sha256": "1534c1043fcd927ceec63d8a5713298c1dfa735550b0b5bf0d3b45541d27e5a7"
 }
