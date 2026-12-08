@@ -1,8 +1,8 @@
 {
-  "version": 104,
-  "nom": "V1.04",
-  "notes": "",
-  "fichier": "update_V1.04.SvLoGGer",
-  "taille": 1973552,
-  "sha256": "addbfb900e7ffdb8fe6429e742a905ca730a7abf2c1328b1c86c30777ad15ad1"
+  "version": 105,
+  "nom": "V1.05",
+  "notes": "• correction bug d'affichage",
+  "fichier": "update_V1.05.SvLoGGer",
+  "taille": 1978000,
+  "sha256": "8060176606d08e80445db19da913008a0c13ca2bd8576ba5ca2927925e020568"
 }
