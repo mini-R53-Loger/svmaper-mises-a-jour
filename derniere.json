@@ -1,8 +1,8 @@
 {
-  "version": 34,
-  "nom": "V0.34",
-  "notes": "• correction wifi et mise à jours",
-  "fichier": "update_V0.34.SvLoGGer",
+  "version": 102,
+  "nom": "V1.02",
+  "notes": "• Retour de bug automatique",
+  "fichier": "update_V1.02.SvLoGGer",
   "taille": 1973552,
-  "sha256": "5d4540c6a64c9d4b7accd168d4817cb26a41b2821caa65b6a2fbe2a35ab345f9"
+  "sha256": "a50d3f9cc4c5b6acaf99305f68db8e3be0a4badd04edb25f5a350792ba8502b9"
 }
