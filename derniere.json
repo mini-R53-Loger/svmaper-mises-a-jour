@@ -1,8 +1,8 @@
 {
-  "version": 102,
-  "nom": "V1.02",
-  "notes": "• Retour de bug automatique",
-  "fichier": "update_V1.02.SvLoGGer",
+  "version": 103,
+  "nom": "V1.03",
+  "notes": "",
+  "fichier": "update_V1.03.SvLoGGer",
   "taille": 1973552,
-  "sha256": "a50d3f9cc4c5b6acaf99305f68db8e3be0a4badd04edb25f5a350792ba8502b9"
+  "sha256": "b0e510898ed94748ee407fc70fdbf4dcb8cf749258a37907be6b0d63e8132bb8"
 }
