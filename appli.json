@@ -1,8 +1,8 @@
 {
-  "versionCode": 17,
-  "versionName": "1.16",
-  "notes": "• possibiliter de signaler un bug",
-  "fichier": "SvMaper-1.16.apk",
-  "taille": 472716,
-  "sha256": "7baef73f1f5b02745bb283c243c1231565bde7b00ad9e665d5b6a3084786c94f"
+  "versionCode": 18,
+  "versionName": "1.17",
+  "notes": "• signalement d'un bug depuis l'application$",
+  "fichier": "SvMaper-1.17.apk",
+  "taille": 473349,
+  "sha256": "9f8391283b68c8847ba5d9176a1bc2e69289092a7a7f93c6fe94241c31841daa"
 }
