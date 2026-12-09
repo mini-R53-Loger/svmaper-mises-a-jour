@@ -1,8 +1,8 @@
 {
-  "version": 108,
-  "nom": "V1.08",
-  "notes": "• correction communication avec l'ECU",
-  "fichier": "update_V1.08.SvLoGGer",
-  "taille": 1979952,
-  "sha256": "b6ffe1c366a586321192b8c5610aaecade61da25945a460d9a4928c8b410547a"
+  "version": 109,
+  "nom": "V1.09",
+  "notes": "",
+  "fichier": "update_V1.09.SvLoGGer",
+  "taille": 1980064,
+  "sha256": "2960b49187c3aa73ff824f4af0dbe5572cf5ab9192f231ee9cdd9908ce10a443"
 }
