@@ -1,8 +1,8 @@
 {
-  "version": 106,
-  "nom": "V1.06",
-  "notes": "• correction de lecture de log\n• correction de mise à jour ECU\n• correction du firmware ECU\n• correction de la page MAP",
-  "fichier": "update_V1.06.SvLoGGer",
-  "taille": 1978320,
-  "sha256": "e0afd86e2bbbb5f3054c0ddb2e902798d5c0ef47f6812eb17cca72b3b821c318"
+  "version": 107,
+  "nom": "V1.07",
+  "notes": "• correction de communication avec un ECU OEM",
+  "fichier": "update_V1.07.SvLoGGer",
+  "taille": 1978672,
+  "sha256": "a8e66856e9b959889b0799af74e35086173044aeb70d785a8155610921919568"
 }
