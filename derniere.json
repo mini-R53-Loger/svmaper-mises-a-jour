@@ -1,8 +1,8 @@
 {
-  "version": 105,
-  "nom": "V1.05",
-  "notes": "• correction bug d'affichage",
-  "fichier": "update_V1.05.SvLoGGer",
-  "taille": 1978000,
-  "sha256": "8060176606d08e80445db19da913008a0c13ca2bd8576ba5ca2927925e020568"
+  "version": 106,
+  "nom": "V1.06",
+  "notes": "• correction de lecture de log\n• correction de mise à jour ECU\n• correction du firmware ECU\n• correction de la page MAP",
+  "fichier": "update_V1.06.SvLoGGer",
+  "taille": 1978320,
+  "sha256": "e0afd86e2bbbb5f3054c0ddb2e902798d5c0ef47f6812eb17cca72b3b821c318"
 }
