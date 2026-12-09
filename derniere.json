@@ -1,8 +1,8 @@
 {
-  "version": 111,
-  "nom": "V1.11",
-  "notes": "",
-  "fichier": "update_V1.11.SvLoGGer",
+  "version": 112,
+  "nom": "V1.12",
+  "notes": "• recherche de mise à jours",
+  "fichier": "update_V1.12.SvLoGGer",
   "taille": 1980256,
-  "sha256": "c91a3e99d6ea856f86e7257634c55cd9820b1f7ffacd29c237b29d5efacb40f1"
+  "sha256": "9bffd9f656ef5c38a0921561a3022c13b387406c4c44e2a52579b039672f60f3"
 }
