@@ -1,8 +1,8 @@
 {
-  "versionCode": 23,
-  "versionName": "1.22",
-  "notes": "• correction wifi",
-  "fichier": "SvMaper-1.22.apk",
-  "taille": 473146,
-  "sha256": "ebb745fb737352657d4d17e5f9ae7e53741d81372907b7779075d4a7aae92626"
+  "versionCode": 24,
+  "versionName": "1.23",
+  "notes": "• Correction de bug Wifi",
+  "fichier": "SvMaper-1.23.apk",
+  "taille": 475879,
+  "sha256": "b7b3e3c53ace84952cfcdaa0e06843c74306359f996751d0e68ffe5544451463"
 }
