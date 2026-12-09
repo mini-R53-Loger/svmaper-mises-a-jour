@@ -1,8 +1,8 @@
 {
-  "version": 120,
-  "nom": "V1.20",
-  "notes": "",
-  "fichier": "update_V1.20.SvLoGGer",
+  "version": 121,
+  "nom": "V1.21",
+  "notes": "• Message quand une nouvelle version du firmware de l'ECU est disponible\n• Nouveau firmware de l'ECU, plus rapide",
+  "fichier": "update_V1.21.SvLoGGer",
   "taille": 1987152,
-  "sha256": "f7b12f70d5671d35250d229d6c8f379ce31f38a557cc5236433bc92449e2c17d"
+  "sha256": "8093522dd5930807e44d2ab6715ec507830cbde0d402e9ad438dbfd3ef8ff6c1"
 }
