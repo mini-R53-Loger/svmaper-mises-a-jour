@@ -1,8 +1,8 @@
 {
-  "version": 122,
-  "nom": "V1.22",
-  "notes": "• Nouvelle version du firmware de l'ECU",
-  "fichier": "update_V1.22.SvLoGGer",
-  "taille": 1987152,
-  "sha256": "d0b677e66289c2bb1dc06918e4ecdc3c87bb82389283eee51ce167499c2a23a7"
+  "version": 123,
+  "nom": "V1.23",
+  "notes": "• Alerte cliquetis à l'ouverture d'un log, avec « Voir le pire » et « Suivant »\n• Bandes rouges sur les graphes aux endroits du cliquetis\n• Nouveau canal « Cliquetis » : le plus gros recul d'avance des 4 cylindres\n• Le rouge n'apparaît plus que pour du vrai cliquetis\n• Tous les logs s'ouvrent de nouveau dans le graphique\n• Log continu : 50 000 trames par fichier par défaut",
+  "fichier": "update_V1.23.SvLoGGer",
+  "taille": 1991712,
+  "sha256": "89692e88e803585a543d820488ceb15818f4091f8cd6584bf120492210114a8a"
 }
