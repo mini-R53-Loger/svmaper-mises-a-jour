@@ -1,8 +1,8 @@
 {
-  "version": 113,
-  "nom": "V1.13",
-  "notes": "",
-  "fichier": "update_V1.13.SvLoGGer",
+  "version": 114,
+  "nom": "V1.14",
+  "notes": "• LED",
+  "fichier": "update_V1.14.SvLoGGer",
   "taille": 1979888,
-  "sha256": "0a1cc67bd36739c8fe37f724943689b1a70b13479d5d6ddfb26d521a79f2dd63"
+  "sha256": "c146179aaca285b451c13e58b104fe5e8fb6636a98864490cea19ded6f5f3427"
 }
