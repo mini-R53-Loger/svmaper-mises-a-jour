@@ -1,8 +1,8 @@
 {
-  "version": 109,
-  "nom": "V1.09",
+  "version": 110,
+  "nom": "V1.10",
   "notes": "",
-  "fichier": "update_V1.09.SvLoGGer",
-  "taille": 1980064,
-  "sha256": "2960b49187c3aa73ff824f4af0dbe5572cf5ab9192f231ee9cdd9908ce10a443"
+  "fichier": "update_V1.10.SvLoGGer",
+  "taille": 1980224,
+  "sha256": "8b7c5b1cf09437b43cc316a07f193657e93fd24cfa3dabfdb499efbca0fd37f7"
 }
