@@ -1,8 +1,8 @@
 {
-  "versionCode": 20,
-  "versionName": "1.19",
-  "notes": "• correction de bug",
-  "fichier": "SvMaper-1.19.apk",
-  "taille": 473089,
-  "sha256": "1534c1043fcd927ceec63d8a5713298c1dfa735550b0b5bf0d3b45541d27e5a7"
+  "versionCode": 21,
+  "versionName": "1.20",
+  "notes": "• correction de detection ECU",
+  "fichier": "SvMaper-1.20.apk",
+  "taille": 473093,
+  "sha256": "7392dcc5dc17d3145c98c4f715a64ea649496072a0494b572e14d1f27a3675a1"
 }
