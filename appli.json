@@ -1,8 +1,8 @@
 {
-  "versionCode": 24,
-  "versionName": "1.23",
-  "notes": "• Correction de bug Wifi",
-  "fichier": "SvMaper-1.23.apk",
-  "taille": 475879,
-  "sha256": "b7b3e3c53ace84952cfcdaa0e06843c74306359f996751d0e68ffe5544451463"
+  "versionCode": 25,
+  "versionName": "1.24",
+  "notes": "• Le logger est associé à l'appli : plus de fenêtre de connexion Wi-Fi\n• Reconnexion automatique après une mise à jour du logger",
+  "fichier": "SvMaper-1.24.apk",
+  "taille": 477425,
+  "sha256": "751f05ab7d7dc27f1b6adf785cc683ee8e93f4290dc350ecc0b106d8007425a0"
 }
