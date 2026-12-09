@@ -1,8 +1,8 @@
 {
-  "version": 119,
-  "nom": "V1.19",
-  "notes": "• Correction de mise à jour de l'ECU\n• Correction de la connextion wifi",
-  "fichier": "update_V1.19.SvLoGGer",
-  "taille": 1986352,
-  "sha256": "5e4b2d1279032b39d0e0f3fd34898f5ca5b83c7069f25e996a1a69e5f4f73c0e"
+  "version": 120,
+  "nom": "V1.20",
+  "notes": "",
+  "fichier": "update_V1.20.SvLoGGer",
+  "taille": 1987152,
+  "sha256": "f7b12f70d5671d35250d229d6c8f379ce31f38a557cc5236433bc92449e2c17d"
 }
