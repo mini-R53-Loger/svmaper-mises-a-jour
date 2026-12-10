@@ -1,8 +1,8 @@
 {
-  "versionCode": 26,
-  "versionName": "1.25",
+  "versionCode": 27,
+  "versionName": "1.26",
   "notes": "• Plus de fenêtre Wi-Fi pendant les mises à jour du logger\n• Reconnexion automatique au logger après une mise à jour",
-  "fichier": "SvMaper-1.25.apk",
-  "taille": 477404,
-  "sha256": "b7504be20e8c69d2545a36b49ba2389ecae9c9458740e073dec33d24814c2c0b"
+  "fichier": "SvMaper-1.26.apk",
+  "taille": 478088,
+  "sha256": "ca2c429dea0068919e3f7467f3a53d0714b1f23e39a74f03c48812dde4695d42"
 }
