@@ -1,8 +1,8 @@
 {
-  "version": 123,
-  "nom": "V1.23",
-  "notes": "• Alerte cliquetis à l'ouverture d'un log, avec « Voir le pire » et « Suivant »\n• Bandes rouges sur les graphes aux endroits du cliquetis\n• Nouveau canal « Cliquetis » : le plus gros recul d'avance des 4 cylindres\n• Le rouge n'apparaît plus que pour du vrai cliquetis\n• Tous les logs s'ouvrent de nouveau dans le graphique\n• Log continu : 50 000 trames par fichier par défaut",
-  "fichier": "update_V1.23.SvLoGGer",
-  "taille": 1991712,
-  "sha256": "89692e88e803585a543d820488ceb15818f4091f8cd6584bf120492210114a8a"
+  "version": 124,
+  "nom": "V1.24",
+  "notes": "• L'alerte cliquetis ne cache plus les graphes : elle remplace la vue d'ensemble en bas\n• Alerte cliquetis en grand au milieu, plus simple\n• Une croix pour fermer l'alerte cliquetis\n• KR1 à KR4 s'appellent maintenant Knc Cyl 1 à 4\n• Avec le firmware ECU v7c : rouge = vrai cliquetis entendu par l'ECU, avec les degrés retirés\n• Orange = anticipation de l'ECU (pas un danger)\n• Rouge à 0° : cliquetis entendu, mais rien retiré\n• Un ⓘ à côté de Cliquetis explique les couleurs (maintenir appuyé)\n• Avec le firmware ECU v7c : vraie correction du cliquetis aussi sous 250 mg de charge\n• KV et KN disparaissent avec le firmware ECU v7c\n• Les noms des valeurs ne sont plus coupés par « … »",
+  "fichier": "update_V1.24.SvLoGGer",
+  "taille": 1992096,
+  "sha256": "e1726638733a647ce3f051f4a1f9ce489bde27f20e92380b61d19779244adf53"
 }
