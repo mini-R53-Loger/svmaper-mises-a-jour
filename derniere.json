@@ -1,8 +1,8 @@
 {
-  "version": 126,
-  "nom": "V1.26",
+  "version": 127,
+  "nom": "V1.27",
   "notes": "• L'alerte cliquetis ne cache plus les graphes : elle remplace la vue d'ensemble en bas\n• Alerte cliquetis en grand au milieu, plus simple\n• Une croix pour fermer l'alerte cliquetis\n• KR1 à KR4 s'appellent maintenant Knc Cyl 1 à 4\n• Avec le firmware ECU v7c : rouge = vrai cliquetis entendu par l'ECU, avec les degrés retirés\n• Orange = anticipation de l'ECU (pas un danger)\n• Rouge à 0° : cliquetis entendu, mais rien retiré\n• Un ⓘ à côté de Cliquetis explique les couleurs (maintenir appuyé)\n• Avec le firmware ECU v7c : vraie correction du cliquetis aussi sous 250 mg de charge\n• KV et KN disparaissent avec le firmware ECU v7c\n• Les noms des valeurs ne sont plus coupés par « … »\n• Carte SD vierge : le logger remet tout seul les dossiers et le fichier de Map\n• Les Map sont remises depuis le logger : la page Map marche tout de suite\n• Les cibles AFR sont gardées dans le logger : changer de carte SD ne les efface plus",
-  "fichier": "update_V1.26.SvLoGGer",
-  "taille": 1993104,
-  "sha256": "547aaf50f7d437c790d40cb758b8afa4a14627422f443ce27d611eb1153f2007"
+  "fichier": "update_V1.27.SvLoGGer",
+  "taille": 1995760,
+  "sha256": "5279e53cb2b48dc195286a70249402e6dc77fb854e2d3b1d823f8505d17f39ec"
 }
