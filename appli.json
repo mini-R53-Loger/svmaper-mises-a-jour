@@ -1,8 +1,8 @@
 {
-  "versionCode": 27,
-  "versionName": "1.26",
-  "notes": "• Plus de fenêtre Wi-Fi pendant les mises à jour du logger\n• Reconnexion automatique au logger après une mise à jour",
-  "fichier": "SvMaper-1.26.apk",
-  "taille": 478088,
-  "sha256": "ca2c429dea0068919e3f7467f3a53d0714b1f23e39a74f03c48812dde4695d42"
+  "versionCode": 28,
+  "versionName": "1.27",
+  "notes": "• Plus de fenêtre Wi-Fi pendant les mises à jour du logger\n• Reconnexion automatique au logger après une mise à jour\n• Dashboard en plein écran : la barre d'Android (heure, batterie) est cachée aussi",
+  "fichier": "SvMaper-1.27.apk",
+  "taille": 478634,
+  "sha256": "19d940f391843df45d75247c7cd85eef2bd84208d01352e0ad16e77539fd82d3"
 }
