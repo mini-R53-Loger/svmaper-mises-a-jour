@@ -1,8 +1,8 @@
 {
-  "version": 202,
-  "nom": "V2.02",
-  "notes": "• LED pendant une mise à jour : des flashs orange rapides tant que les données passent\n• Ne coupe pas le courant pendant l'installation : attends que le Wi-Fi du logger revienne",
-  "fichier": "update_V2.02.SvLoGGer",
+  "version": 203,
+  "nom": "V2.03",
+  "notes": "• Page Map : pour changer une échelle (régime, MAF), touche sa valeur, réponds « Oui », puis tape la nouvelle valeur comme dans une case\n• Page Map : le bouton « Échelles » et sa fenêtre sont supprimés",
+  "fichier": "update_V2.03.SvLoGGer",
   "taille": 2268880,
-  "sha256": "c08c1b0e8eb7879544ca1c745bfdb3343a81a4bbfcf6a959015792910dad7a7c"
+  "sha256": "0f95e9a6daa03588a07f144b405e729dcae04aaab8ef7b9c4d8fe70b46e68b69"
 }
