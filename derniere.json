@@ -1,8 +1,8 @@
 {
-  "version": 200,
-  "nom": "V2.00",
-  "notes": "• Beaucoup plus de place dans le logger pour les prochaines nouveautés (programme et pages)\n• Première installation de cette version : la LED clignote orange, attends que le logger ait redémarré, ne coupe pas le courant\n• Mise à jour coupée (courant ou carte retirée) : laisse la carte SD dans le logger et rallume, il la reprend tout seul\n• Si une version ne démarre pas : le logger la remet tout seul depuis la carte SD, ou installe une version plus récente posée dessus\n• correction de bug diver surtout en multi map",
-  "fichier": "update_V2.00.SvLoGGer",
-  "taille": 2268640,
-  "sha256": "74633644213b12f129ea0c6ab79c98888000d470c86eeb64b5015eb8dd443687"
+  "version": 201,
+  "nom": "V2.01",
+  "notes": "• LED pendant une mise à jour : elle clignote en orange tant que ça avance (avant, elle se figeait et on croyait à un plantage)\n• Pour cette mise à jour-ci, la LED peut encore se figer : attends que le Wi-Fi du logger revienne, ne coupe pas le courant",
+  "fichier": "update_V2.01.SvLoGGer",
+  "taille": 2268944,
+  "sha256": "6674eb924ccb533d47f7ea1f3cb0ddb4e0bdffdfd4ebdbd2b14bc74586b08e78"
 }
