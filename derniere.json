@@ -1,8 +1,8 @@
 {
-  "version": 204,
-  "nom": "V2.04",
-  "notes": "",
-  "fichier": "update_V2.04.SvLoGGer",
-  "taille": 2268880,
-  "sha256": "134f7939962af68931b783376e7ca9b0c63df823411f5a05ab74371de714ce2a"
+  "version": 205,
+  "nom": "V2.05",
+  "notes": "• Ralenti : les températures affichées étaient décalées d'une case, c'est corrigé (tes valeurs de ralenti ne changent pas)\n• Une échelle ne change pas en live : le logger te le dit, et le live tuning et l'auto-calibration attendent que tu appuies sur « Envoyer les modifications à l'ECU »\n• Rapports de boîte (1, 2, 3…) : ils ne se modifient plus comme une échelle\n• Changer une échelle : le message donne toutes les maps qui ont la même échelle, en Map 1, en Map 2 et dans le calculateur\n• Échelle en °C : « -35 » veut dire -35 °C (avant, le logger enlevait 35)\n• Durées d'écriture dans le calculateur corrigées : environ 20 secondes pour les Map\n• Envoi au calculateur plus rapide : les zones vides ne sont plus envoyées",
+  "fichier": "update_V2.05.SvLoGGer",
+  "taille": 2269840,
+  "sha256": "133546aea06aefb3692188f9473a4c1f304db4d1eeeeadf8514a844317d1f109"
 }
