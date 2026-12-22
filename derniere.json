@@ -1,8 +1,8 @@
 {
-  "version": 206,
-  "nom": "V2.06",
-  "notes": "• Envoi au calculateur : blocs un peu plus grands, un peu plus rapide",
-  "fichier": "update_V2.06.SvLoGGer",
+  "version": 207,
+  "nom": "V2.07",
+  "notes": "• Durée d'envoi des Map affichée : environ 15 secondes max (20 avant)",
+  "fichier": "update_V2.07.SvLoGGer",
   "taille": 2269968,
-  "sha256": "f51da15fd66703ddc79a85a7bd4332662040ef3cf7cdee3f87d15fb42981fd51"
+  "sha256": "a2dec19cff71bc130a8dbae810b3a26af12012e5ab56bef4f91ddb39ae9fae7f"
 }
