@@ -1,8 +1,8 @@
 {
-  "version": 201,
-  "nom": "V2.01",
-  "notes": "• LED pendant une mise à jour : elle clignote en orange tant que ça avance (avant, elle se figeait et on croyait à un plantage)\n• Pour cette mise à jour-ci, la LED peut encore se figer : attends que le Wi-Fi du logger revienne, ne coupe pas le courant",
-  "fichier": "update_V2.01.SvLoGGer",
-  "taille": 2268944,
-  "sha256": "6674eb924ccb533d47f7ea1f3cb0ddb4e0bdffdfd4ebdbd2b14bc74586b08e78"
+  "version": 202,
+  "nom": "V2.02",
+  "notes": "• LED pendant une mise à jour : des flashs orange rapides tant que les données passent\n• Ne coupe pas le courant pendant l'installation : attends que le Wi-Fi du logger revienne",
+  "fichier": "update_V2.02.SvLoGGer",
+  "taille": 2268880,
+  "sha256": "c08c1b0e8eb7879544ca1c745bfdb3343a81a4bbfcf6a959015792910dad7a7c"
 }
