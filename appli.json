@@ -1,8 +1,9 @@
 {
-  "versionCode": 29,
-  "versionName": "1.28",
-  "notes": "• Plus de fenêtre Wi-Fi pendant les mises à jour du logger\n• Reconnexion automatique au logger après une mise à jour\n• Dashboard en plein écran : la barre d'Android (heure, batterie) est cachée aussi",
-  "fichier": "SvMaper-1.28.apk",
-  "taille": 478628,
-  "sha256": "5e961a295d71125e36ace6e5da5a12b26f5a6f1c3111ac0dd43e0f697b6a4f44"
+  "versionCode": 30,
+  "versionName": "1.29",
+  "notes": "• Appli en français ou en anglais : elle prend la langue choisie dans le logger\n• Mise à jour du logger sans 4G : l'appli la télécharge avec ton Wi-Fi internet, puis se connecte au logger",
+  "notes_en": "• App in French or English: it uses the language chosen in the logger\n• Logger updates without mobile data: the app downloads them over your internet Wi-Fi, then connects to the logger",
+  "fichier": "SvMaper-1.29.apk",
+  "taille": 484858,
+  "sha256": "4dcdd87e29bf0638d78e6aab4202da2224df720a2c0ee1fc474d6e5ed5db4918"
 }
