@@ -1,8 +1,9 @@
 {
-  "version": 207,
-  "nom": "V2.07",
-  "notes": "• Durée d'envoi des Map affichée : environ 15 secondes max (20 avant)",
-  "fichier": "update_V2.07.SvLoGGer",
-  "taille": 2269968,
-  "sha256": "a2dec19cff71bc130a8dbae810b3a26af12012e5ab56bef4f91ddb39ae9fae7f"
+  "version": 209,
+  "nom": "V2.09",
+  "notes": "• Logger en français ou en anglais : bouton « Français / English » sur la page Logger, dans Outils",
+  "notes_en": "• Logger in French or English: “Français / English” button on the Logger page, in Tools",
+  "fichier": "update_V2.09.SvLoGGer",
+  "taille": 2403600,
+  "sha256": "3d201de7bb28342d1f4fe4e4c45386210f9a0d9ea5854c598f148368cf3f6ecc"
 }
