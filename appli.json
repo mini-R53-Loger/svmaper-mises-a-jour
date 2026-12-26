@@ -1,9 +1,9 @@
 {
-  "versionCode": 30,
-  "versionName": "1.29",
-  "notes": "• Appli en français ou en anglais : elle prend la langue choisie dans le logger\n• Mise à jour du logger sans 4G : l'appli la télécharge avec ton Wi-Fi internet, puis se connecte au logger",
-  "notes_en": "• App in French or English: it uses the language chosen in the logger\n• Logger updates without mobile data: the app downloads them over your internet Wi-Fi, then connects to the logger",
-  "fichier": "SvMaper-1.29.apk",
-  "taille": 484858,
-  "sha256": "4dcdd87e29bf0638d78e6aab4202da2224df720a2c0ee1fc474d6e5ed5db4918"
+  "versionCode": 31,
+  "versionName": "1.30",
+  "notes": "• Notification quand une mise à jour du logger ou de l'appli est disponible, même appli fermée",
+  "notes_en": "• Notification when a logger or app update is available, even when the app is closed",
+  "fichier": "SvMaper-1.30.apk",
+  "taille": 488160,
+  "sha256": "514a3bf680aef241366c1f48cc41fcdf5dcb16ecc6fa6f46401028bc183e317d"
 }
