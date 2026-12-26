@@ -1,9 +1,9 @@
 {
-  "version": 209,
-  "nom": "V2.09",
-  "notes": "• Logger en français ou en anglais : bouton « Français / English » sur la page Logger, dans Outils",
-  "notes_en": "• Logger in French or English: “Français / English” button on the Logger page, in Tools",
-  "fichier": "update_V2.09.SvLoGGer",
-  "taille": 2403600,
-  "sha256": "3d201de7bb28342d1f4fe4e4c45386210f9a0d9ea5854c598f148368cf3f6ecc"
+  "version": 210,
+  "nom": "V2.10",
+  "notes": "• Première mise à jour de l'ECU : un petit tuto explique la sauvegarde puis la mise à jour, avec une croix pour ne pas le faire\n• Le logger se souvient si un ECU a déjà été mis à jour : sinon, le tuto s'affiche même si le logger n'est pas branché à la voiture",
+  "notes_en": "• First ECU update: a short guide explains the backup, then the update, with a cross to skip it\n• The logger remembers if an ECU has already been updated: if not, the guide appears even when the logger is not connected to the car",
+  "fichier": "update_V2.10.SvLoGGer",
+  "taille": 2403888,
+  "sha256": "bbad4fffff63c46ae21642c3b22146d069a3d3b5e6c1df036099994d9f6e13d0"
 }
