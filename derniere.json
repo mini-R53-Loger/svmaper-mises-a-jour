@@ -1,9 +1,9 @@
 {
-  "version": 210,
-  "nom": "V2.10",
-  "notes": "• Première mise à jour de l'ECU : un petit tuto explique la sauvegarde puis la mise à jour, avec une croix pour ne pas le faire\n• Le logger se souvient si un ECU a déjà été mis à jour : sinon, le tuto s'affiche même si le logger n'est pas branché à la voiture",
-  "notes_en": "• First ECU update: a short guide explains the backup, then the update, with a cross to skip it\n• The logger remembers if an ECU has already been updated: if not, the guide appears even when the logger is not connected to the car",
-  "fichier": "update_V2.10.SvLoGGer",
-  "taille": 2403888,
-  "sha256": "bbad4fffff63c46ae21642c3b22146d069a3d3b5e6c1df036099994d9f6e13d0"
+  "version": 211,
+  "nom": "V2.11",
+  "notes": "• Première mise à jour de l'ECU : les Map de ta voiture sont toujours gardées, même si elles ont déjà été modifiées : elle roule pareil avant et après\n• Réparer un ECU garde les Map que tu as réglées\n• Moteur allumé pendant une écriture : message clair, et rien n'est modifié dans l'ECU\n• Envoi à l'ECU coupé, ou Wi-Fi perdu : l'écran dit quoi faire\n• Veille : la question « Toujours là ? » s'affiche toujours avant de couper le Wi-Fi\n• Richesse (AFR) : plus de fausses chutes à 0 dans les logs, le Dashboard et les alarmes\n• Auto-calibration : l'état affiché est le bon, et le bouton « Arrêter » marche\n• Map 2 : les anciennes valeurs ne reviennent plus, et rien n'est effacé sans te le dire\n• Téléphone et tablette : plus de boutons ni de textes coupés, et les fenêtres s'ouvrent devant\n• Dashboard : bonnes unités pour le papillon (°) et la pression d'admission (hPa)\n• Fichier de mise à jour refusé : la vraie raison est affichée",
+  "notes_en": "• First ECU update: your car's maps are always kept, even if they were already modified: it drives the same before and after\n• Repairing an ECU keeps the maps you tuned\n• Engine running during a write: clear message, and nothing is changed in the ECU\n• ECU write interrupted, or Wi-Fi lost: the screen says what to do\n• Sleep: the “Still there?” question is always shown before the Wi-Fi turns off\n• AFR: no more false drops to 0 in logs, the Dashboard and alarms\n• Auto-calibration: the state shown is right, and the “Stop” button works\n• Map 2: old values no longer come back, and nothing is erased without telling you\n• Phone and tablet: no more cut-off buttons or text, and windows open in front\n• Dashboard: right units for the throttle (°) and the intake pressure (hPa)\n• Update file refused: the real reason is shown",
+  "fichier": "update_V2.11.SvLoGGer",
+  "taille": 2407424,
+  "sha256": "c1990c820fb39bb9304aac0196a9a0cc7768f2792d644001894ef285122a8483"
 }
