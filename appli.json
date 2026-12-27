@@ -1,9 +1,9 @@
 {
-  "versionCode": 31,
-  "versionName": "1.30",
-  "notes": "• Notification quand une mise à jour du logger ou de l'appli est disponible, même appli fermée",
-  "notes_en": "• Notification when a logger or app update is available, even when the app is closed",
-  "fichier": "SvMaper-1.30.apk",
-  "taille": 488160,
-  "sha256": "514a3bf680aef241366c1f48cc41fcdf5dcb16ecc6fa6f46401028bc183e317d"
+  "versionCode": 32,
+  "versionName": "1.31",
+  "notes": "• Mise à jour refusée par le logger : c'est dit tout de suite, avec quoi regarder (avant : 5 minutes d'attente)\n• Avec la 4G/5G, la mise à jour du logger est toujours proposée\n• Wi-Fi du logger perdu puis revenu : l'appli le voit toute seule\n• Wi-Fi du téléphone éteint : l'appli te le dit\n• Messages plus clairs, en français et en anglais",
+  "notes_en": "• Update refused by the logger: you are told right away, with what to check (before: a 5-minute wait)\n• With 4G/5G, the logger update is always offered\n• Logger Wi-Fi lost and back again: the app notices by itself\n• Phone Wi-Fi turned off: the app tells you\n• Clearer messages, in French and English",
+  "fichier": "SvMaper-1.31.apk",
+  "taille": 489854,
+  "sha256": "3d6ff894601087e9d626f369f2f45286e96567b1f698ed306c5e018fb6ed2efe"
 }
